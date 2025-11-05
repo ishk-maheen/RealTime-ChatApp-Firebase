@@ -22,7 +22,7 @@ const firebaseConfig = {
   authDomain: "real-time-database-93f22.firebaseapp.com",
   databaseURL: "https://real-time-database-93f22-default-rtdb.firebaseio.com",
   projectId: "real-time-database-93f22",
-  storageBucket: "real-time-database-93f22.firebasestorage.app",
+  storageBucket: "real-time-database-93f22.appspot.com", // ✅ not .app
   messagingSenderId: "341103781925",
   appId: "1:341103781925:web:6a6bcabe2e5015379b37cc",
   measurementId: "G-VH438Z9FQR"
