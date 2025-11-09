@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Feedback Form</title>
+</head>
+<body>
+    <div class="container">
+        <h1 align="center">Feedback Form</h1><br>
+        <form id="feedback-form">
+            <label for="name">Name: </label>
+            <input type="text" name="name" id="name" placeholder="Enter your name" required>
+
+            <label for="fatherName">Father's Name: </label>
+            <input type="text" name="fatherName" id="fatherName" placeholder="Enter your father's name" required>
+
+            <label>Gender: </label>
+            <div class="gender-group">
+                <input type="radio" name="gender" id="male" value="Male" required>
+                <label for="male">Male</label>
+                <input type="radio" name="gender" id="female" value="Female" required>
+                <label for="female">Female</label>
+            </div>
+
+            <label for="date">Date/Time: </label>
+            <input type="datetime-local" name="date" id="date" required>
+
+            <label for="email">Email: </label>
+            <input type="email" name="email" id="email" placeholder="Enter your email" required>
+
+            <label for="rating">Ratings:</label>
+            <select name="rating" id="rating" required>
+                <option value="0">Please Select...</option>
+                <option value="1">Very Bad ☹️</option>
+                <option value="2">Bad 😓</option>
+                <option value="3">Average 🙂</option>
+                <option value="4">Good ☺️</option>
+                <option value="5">Very Good 🥰</option>
+            </select>
+
+            <label for="message">Message: </label>
+            <textarea name="message" id="message" cols="30" rows="5" required>Give your feedback...</textarea>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

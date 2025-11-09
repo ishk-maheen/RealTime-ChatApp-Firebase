@@ -1,0 +1,169 @@
+/* ---------- General Reset ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* ---------- Body Styling ---------- */
+body {
+    background: linear-gradient(135deg, #7f57ff, #9d71ff);
+    background-color: #d9e7f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px 20px;
+}
+
+/* ---------- Container ---------- */
+.container {
+    background: #f7f5ff;
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 650px;
+    transition: all 0.3s ease;
+    opacity: 0;
+    transform: translateY(50px);
+    animation: fadeUp 1s ease-out forwards;
+}
+
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container:hover {
+    transform: scale(1.01);
+}
+
+/* ---------- Heading ---------- */
+.container h1 {
+    text-align: center;
+    color: #333;
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------- Labels ---------- */
+label {
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+/* ---------- Inputs, Selects & Textarea ---------- */
+input[type="text"],
+input[type="email"],
+input[type="datetime-local"],
+select,
+textarea {
+    width: 100%;
+    height: 40px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+    margin-bottom: 15px;
+    transition: all 0.2s ease;
+}
+
+textarea {
+    height: 100px;
+}
+
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #6a48e0;
+    box-shadow: 0 0 5px rgba(106, 90, 205, 0.3);
+}
+
+/* ---------- Gender Section ---------- */
+input[type="radio"] {
+    margin-right: 5px;
+}
+
+label[for="male"],
+label[for="female"] {
+    font-weight: normal;
+    margin-right: 15px;
+}
+
+/* ---------- Gender Section ---------- */
+.gender-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    /* space between options */
+    margin-bottom: 15px;
+}
+
+.gender-group label {
+    font-weight: 500;
+    margin: 0;
+}
+
+
+/* ---------- Button ---------- */
+button {
+    width: 100%;
+    background: linear-gradient(135deg, #7f57ff, #9d71ff);
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #6a48e0, #8d63f2);
+    box-shadow: 0 5px 15px rgba(106, 90, 205, 0.3);
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+    .container {
+        padding: 25px 30px;
+    }
+
+    .container h1 {
+        font-size: 24px;
+    }
+
+    button {
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    .container h1 {
+        font-size: 22px;
+    }
+
+    input,
+    select,
+    textarea {
+        font-size: 13px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 10px;
+    }
+}

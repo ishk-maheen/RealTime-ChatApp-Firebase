@@ -74,7 +74,7 @@ document.getElementById('logoutBtn')?.addEventListener('click', () => {
   signOut(auth)
     .then(() => {
       alert('LogOut Successfully! ❤️');
-      window.location.href = 'index.html';
+      window.location.href = 'feedback.html';
     })
     .catch(error => alert(error.message));
 });
@@ -189,4 +189,29 @@ function editMessage(messageId, messageElement, oldText) {
 const themeBtn = document.getElementById("themeToggleBtn");
 themeBtn?.addEventListener("click", () => {
   document.body.classList.toggle("dark");
+});
+
+const feedback = document.getElementById("feedback-form");
+
+feedback.addEventListener("submit", (e) => {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value;
+  const fatherName = document.getElementById("fatherName").value;
+  const gender = document.querySelector('input[name="gender"]:checked')?.value || "Not Specified";
+  const date = document.getElementById("date").value;
+  const email = document.getElementById("email").value;
+  const rating = document.getElementById("rating").value;
+  const message = document.getElementById("message").value;
+
+  push(ref(db, "Feedback"), { name, fatherName, gender, date, email, rating, message })
+    .then(() => {
+      alert("Thanks for your feedback! 💖");
+      feedback.reset();
+      window.location.href = "index.html";
+    })
+    .catch((error) => {
+      alert("Error: " + error.message);
+    });
+
 });
